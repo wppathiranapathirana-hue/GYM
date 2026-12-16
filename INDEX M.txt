@@ -1,0 +1,23 @@
+
+function toggleMenu() {
+  document.getElementById("nav").classList.toggle("show");
+}
+
+document.getElementById("joinForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const phone = document.getElementById("phone").value;
+  const plan = document.getElementById("plan").value;
+
+  const message = `Hello SHANK GYM!
+Name: ${name}
+Phone: ${phone}
+Membership: ${plan}
+I want to join your gym.`;
+
+  window.open(
+    "https://wa.me/94718079900?text=" + encodeURIComponent(message),
+    "_blank"
+  );
+});
